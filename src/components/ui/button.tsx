@@ -18,6 +18,9 @@ const buttonVariants = cva(
           "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        hero: "bg-gradient-primary text-bakko-dark font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300",
+        cta: "bg-bakko-pink text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300",
+        map: "bg-white/20 backdrop-blur-sm text-bakko-dark border border-white/30 hover:bg-white/30 transition-all duration-300",
       },
       size: {
         default: "h-10 px-4 py-2",
